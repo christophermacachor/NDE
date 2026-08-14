@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "title": "The Enterarchon Perinatal Imprint: NDE Architecture as Enteric Brain Memory",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "description": "Near-death experiences (NDEs) exhibit a core phenomenological architecture—out-of-body experiences, tunnel passage, bright light encounters, life reviews—yet no systematic framework explains why this architecture varies between individuals. The Enterarchon Hypothesis (Macachor, Ω-S-004) posits that the enteric nervous system (ENS) is the primary neural substrate of consciousness, with the central nervous system serving as a secondary processing layer connected via the vagus nerve. This article extends that framework to propose the Enterarchon Perinatal Imprint: the modality of birth imprints a distinct spatial template upon the ENS, which is reactivated during subsequent near-death events. This theoretical framework synthesizes: (1) the largest systematic qualitative analysis of NDEs (Hashemi et al., 2023; n = 465 NDErs across 54 studies, 1980–2022); (2) independent childbirth-related NDE case reports (Wistrand, 2012); (3) extended-coma veridical NDEs (Sepioni et al., 2024); (4) critical-care obstetric NDEs (Panditrao et al., 2010; Oldak et al., 2024); (5) verified physician NDE during childbirth (Woollacott & Peyton, 2021); (6) developmental neurobiology of the ENS (Furness, 2006, 2012; Le Douarin & Teillet, 1973); (7) microbiome-gut-brain axis research (Cryan et al., 2019; Dominguez-Bello et al., 2010); and (8) the Enterarchon Hypothesis corpus (Macachor, Ω-S-003/004), which establishes the ENS as the primary scalar receiver of non-local consciousness. Six childbirth-related cases with determinable birth context were identified from the systematic corpus, supplemented by recent case reports from the obstetric literature. Stratification reveals a bifurcation: vaginal birth NDEs feature directional, compressive, tunnel-like phenomenology; cesarean section NDEs feature spatial, exposed, veridical surgical-field phenomenology. The Enterarchon framework reframes this bifurcation: the tunnel is not merely the birth canal—it is the compression of the enteric brain through the canal. The surgical field is not merely the opened abdomen—it is the exposure of the enteric brain when the abdominal cavity is opened. The vagus nerve, as the scalar channel between ENS and CNS, transmits these perinatal imprints to cortical memory. The NDE is not a window into a universal afterlife but a reactivation of the first moment of enteric consciousness, filtered through the perinatal spatial template. The perinatal imprint hypothesis generates novel predictions: (1) individuals born via water birth will report NDEs with minimal spatial structure; (2) fecal microbiota transplantation may alter NDE recall or phenomenology; (3) vagal nerve stimulation during cardiac arrest may produce NDE-like states; (4) birth modality will correlate with Greyson Scale sub-scores.",
+    "creators": [
+      {
+        "name": "Macachor, Christopher",
+        "affiliation": "Macachor Absolute Scalar Research, Independent Scholar",
+        "orcid": "0009-0008-0100-2856"
+      }
+    ],
+    "keywords": [
+      "near-death experience",
+      "enteric nervous system",
+      "enterarchon hypothesis",
+      "perinatal imprint",
+      "non-local consciousness",
+      "cesarean section",
+      "vaginal birth",
+      "vagus nerve",
+      "scalar field",
+      "gut-brain axis",
+      "neuroquantology",
+      "childbirth NDE",
+      "veridical perception"
+    ],
+    "access_right": "open",
+    "license": "CC-BY-NC-ND-4.0",
+    "language": "eng",
+    "related_identifiers": [
+      {
+        "relation": "isSupplementedBy",
+        "identifier": "10.5281/zenodo.21846342",
+        "resource_type": "publication",
+        "scheme": "doi"
+      },
+      {
+        "relation": "isSupplementedBy",
+        "identifier": "10.5281/zenodo.21868016",
+        "resource_type": "publication",
+        "scheme": "doi"
+      },
+      {
+        "relation": "isIdenticalTo",
+        "identifier": "https://macachor.org",
+        "resource_type": "other",
+        "scheme": "url"
+      },
+      {
+        "relation": "isIdenticalTo",
+        "identifier": "https://github.com/christophermacachor/Enteric-Mind-Vagus-Nerve",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "communities": [
+      {
+        "identifier": "neuroquantology"
+      },
+      {
+        "identifier": "consciousness-research"
+      }
+    ],
+    "notes": "Ω-S-005: Enterarchon Perinatal Imprint • Scalar Field Research • Non-Local Consciousness Archive. Article Type: Original Research / Theoretical Framework. Word Count: Abstract: 312 words | Main Text: ~4,800 words.",
+    "version": "Ω-S-005",
+    "journal_title": "Macachor Absolute Scalar Research Archive"
+  }
+}
