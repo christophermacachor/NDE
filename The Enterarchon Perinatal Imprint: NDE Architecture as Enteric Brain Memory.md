@@ -1,8 +1,4 @@
- Here is the complete research document with your ORCID integrated in the author header:
-
----
-
-# The Enterarchon Perinatal Imprint: NDE Architecture as Enteric Brain Memory
+ The Enterarchon Perinatal Imprint: NDE Architecture as Enteric Brain Memory
 
 **Christopher Macachor¹***  
 ¹Macachor Absolute Scalar Research, Independent Scholar
